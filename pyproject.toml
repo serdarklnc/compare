@@ -1,0 +1,17 @@
+[project]
+name = "compare"
+version = "0.1.0"
+description = "İki Python (.py) dosyasını karşılaştıran araç"
+readme = "README.md"
+authors = [
+    { name = "serdarklnc", email = "serdarklnc@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+compare = "compare:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
